@@ -1,0 +1,3 @@
+from setuptools import setup
+from glob import glob
+setup(name='tb4_slam_lab',version='1.0.0',packages=['tb4_slam_lab'],data_files=[('share/ament_index/resource_index/packages',['resource/tb4_slam_lab']),('share/tb4_slam_lab',['package.xml']),('share/tb4_slam_lab/launch',glob('launch/*.py'))],install_requires=['setuptools'],zip_safe=True,maintainer='Project maintainer',maintainer_email='maintainer@example.org',description='TurtleBot4 SLAM lab',license='Apache-2.0',entry_points={'console_scripts':['mapper = tb4_slam_lab.mapper:main','explore = tb4_slam_lab.driver:main','record = tb4_slam_lab.recorder:main']})

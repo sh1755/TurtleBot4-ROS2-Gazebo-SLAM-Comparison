@@ -1,0 +1,7 @@
+{
+  "source": "synthetic point clouds, not Gazebo",
+  "seed": 27,
+  "odometry_rmse_m": 0.36553832964590716,
+  "icp_rmse_m": 0.017660978219656693,
+  "accepted_icp_fraction": 1.0
+}
