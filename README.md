@@ -4,6 +4,11 @@
 
 A hands-on robotics lab for exploring mapping, localization and autonomous navigation with the simulated TurtleBot4 Standard. Compare three mapping approaches, then use a saved map for particle-filter localization.
 
+
+
+<p align="center">
+  <img src="docs/images/turtlebot4_slam_navigation_pipeline.png" width="100%">
+</p>
 > Ubuntu 22.04 · 
 
 ## System architecture
